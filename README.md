@@ -4,7 +4,7 @@
 
 It focuses on **fast LAN transfers ⚡, simple UI 🎨, and secure PIN-based authentication 🔐**.
 
---- You Win :)
+--- You Win :) Wait and see the impact
 
 ## ✨ Features
 
